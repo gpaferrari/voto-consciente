@@ -1,22 +1,22 @@
 [
   {
+    "id": "news-haddad-governador-1797828666883-7rj7",
+    "candidateId": "haddad-governador",
+    "candidateName": "Fernando Haddad",
+    "title": "Haddad não descarta candidatura em 2030, exalta legado e diz que Lula 4 pode começar em recessão técnica",
+    "source": "CNN Brasil",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOEpkZW1xNndRVkt3anpmRVBObkdDMEhoVG94SjllVE9BNlVXRTFTSUh0S1VfWUlqenFnWThUaXRyVnROSFNvOUVaQkRIZmtRN1pqWTZadGMxWEtncEFON0ZLeDAtcldHazRwbndvVWhRSjlVRXMwYms4QXlQcVhxUHF0YXNZeGk3WTN1NkgxSWZDZ2VCMzJfekl4Tnd6c1hEc0xQcjItVjBaQWZtQ196VjRsNTN3WjZTQjYxSVhVSGkwUElIVnI4Z2k5VGF5Mm9lT1Jya1Y4RnVUZw?oc=5",
+    "publishedAt": "2026-12-20",
+    "category": "declaracao",
+    "isVerifiedSource": true
+  },
+  {
     "id": "news-tarcisio-governador-1797786202552-476k",
     "candidateId": "tarcisio-governador",
     "candidateName": "Tarcísio de Freitas (Governador Reeleito SP)",
     "title": "Adnet questiona Tarcísio sobre corte de verba contra enchentes em SP",
     "source": "Poder360",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdFFPVERUc0hHc28zQ1ExUkJ6QThJV3dCTzdpcmJjT0dQblp6djlTSXNCZHRqNms4Sk1IQzNDS2VJbXIwZTducTA4U0N6UUZEWVcyZ1QwMm5PRWxDeWdSWmxaWkdiN0lWV1VUaU93N05IZm1NT05LbWFnajhrLVVCMnNKdl9vR20ySlQ3SHBjdXVVSVpYcDJUN2xZSXhWM1JEdFFPYXB5WFducVlJRTVF?oc=5",
-    "publishedAt": "2026-12-20",
-    "category": "declaracao",
-    "isVerifiedSource": true
-  },
-  {
-    "id": "news-haddad-governador-1797786203363-uy6a",
-    "candidateId": "haddad-governador",
-    "candidateName": "Fernando Haddad",
-    "title": "Haddad não descarta candidatura em 2030, exalta legado e diz que Lula 4 pode começar em recessão técnica",
-    "source": "CNN Brasil",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOEpkZW1xNndRVkt3anpmRVBObkdDMEhoVG94SjllVE9BNlVXRTFTSUh0S1VfWUlqenFnWThUaXRyVnROSFNvOUVaQkRIZmtRN1pqWTZadGMxWEtncEFON0ZLeDAtcldHazRwbndvVWhRSjlVRXMwYms4QXlQcVhxUHF0YXNZeGk3WTN1NkgxSWZDZ2VCMzJfekl4Tnd6c1hEc0xQcjItVjBaQWZtQ196VjRsNTN3WjZTQjYxSVhVSGkwUElIVnI4Z2k5VGF5Mm9lT1Jya1Y4RnVUZw?oc=5",
     "publishedAt": "2026-12-20",
     "category": "declaracao",
     "isVerifiedSource": true
@@ -33,18 +33,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-ronaldo-caiado-presidente-1797786200909-ob20",
-    "candidateId": "ronaldo-caiado-presidente",
-    "candidateName": "Ronaldo Caiado",
-    "title": "“Não vamos misturar os sinais”: Caiado evita falar sobre disputa de 2028",
-    "source": "Folha Z",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkdyaUctcjNKTDNMZk11MXZkcnpIRHpYRVFHdTd0UjFscFR1QlFhYzRNLXlXODByQTFaLU5aNV9iNVJHTWlPZDBBYjdNdXdEbDNQNWZ0R0RqNFNBLVZfTkhNdDBwcTE0VnB5bGQ2S3lPX09OcC1RRlRXVnJmSUJuWW1lMEY2bnl0OEoxUFZkcHpDMUxIbV9FLUp1MWgtNTVtRkg4?oc=5",
-    "publishedAt": "2026-12-18",
-    "category": "declaracao",
-    "isVerifiedSource": true
-  },
-  {
-    "id": "news-andre-do-prado-senador-1797786207419-i5ns",
+    "id": "news-andre-do-prado-senador-1797828670336-r666",
     "candidateId": "andre-do-prado-senador",
     "candidateName": "André do Prado",
     "title": "Tarcísio é diplomado governador eleito de SP; Derrite e André do Prado, senadores eleitos",
@@ -55,7 +44,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-andre-do-prado-senador-1797786207419-yhsx",
+    "id": "news-andre-do-prado-senador-1797828670336-mb7i",
     "candidateId": "andre-do-prado-senador",
     "candidateName": "André do Prado",
     "title": "Tarcísio é diplomado em solenidade marcada por protestos",
@@ -66,7 +55,18 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-tarcisio-governador-1797786202552-tht2",
+    "id": "news-tarcisio-governador-1797828666150-4evu",
+    "candidateId": "tarcisio-governador",
+    "candidateName": "Tarcísio de Freitas (Governador Reeleito SP)",
+    "title": "Tarcísio é diplomado para 2º mandato como governador de SP",
+    "source": "Poder360",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2E4XzZwSlEyNzFGUm45TGtYV2J2Uzd6REVXYnJhM2syVEZmT2FoUHZFcENlUGVUb3Jlc2pXeVVwRUdTUHNIc2l0eWNfWlpBaV9FRGdlVEJXemJzTTlqTnJFTkY3RzEzS2piM1dPaUdxb211SEJ6ZkZCbldJdnlxYkFYM3pDMHdYeENmeGJkMGZmS1U5OThqNEdNT0xwU0Qtc0JlTm5waXdPM1U?oc=5",
+    "publishedAt": "2026-12-18",
+    "category": "declaracao",
+    "isVerifiedSource": true
+  },
+  {
+    "id": "news-tarcisio-governador-1797828666150-sr81",
     "candidateId": "tarcisio-governador",
     "candidateName": "Tarcísio de Freitas (Governador Reeleito SP)",
     "title": "Tarcísio de Freitas é diplomado pelo TRE para segundo mandato em São Paulo",
@@ -77,12 +77,23 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-andre-do-prado-senador-1797786207419-yz2i",
+    "id": "news-andre-do-prado-senador-1797828670336-jgjb",
     "candidateId": "andre-do-prado-senador",
     "candidateName": "André do Prado",
     "title": "Tarcísio, Derrite, André do Prado e deputados eleitos por SP são diplomados pelo TRE",
     "source": "G1",
     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPc2tTaHlDNmRnOW1UWV9hcTdNRVVZQy05eXJsVGtqYU1JUFJ2Mk9BZlZqOGlNcGU1SGpPRDl4Qk1tT1ZTd2ZkeVJpcGVld3FEZFhIQUtBei1nalJIVzAwdHB3WkpITHJfdUdXaUYxcmpBWEs4TFBUeURyYmwxNWtxcDJ4OEJxQ3VFa3Btc1BvaXRSNWNtV2QyOE84eXpsaURaTjJBUTJaWExMVTlOWFF2cVBEbm5YOWxjc05uYzhmRHpmVVpSVktZQmM2aUZkYnVLdWpteHRacFN3ZUF4c0ozU0NvSTVLLWZ5NWcxaWJaX3DSAf8BQVVfeXFMTk96RElEWlcwaXlBMmNzVnFVQ01IZDE5S0hNQUNoYkJraUh1MncwLVlyYk92RnZBY1AzbUlZOXcxdVNIYWtIMWJ2N1pLbUxoaHl0TVExUklHV1lvdWxoUDQtMllLMWhGZlFJVVBsVVREdkJXUFRodVY0VUppNGkyOXhpbjM4NDB2M29vY29PRlZNdkV3eDBsbFdpQ3o4QUY4RUJjbm55OEF0NVdXSmpfQ2NKWk5LRW5va3NxWFQ2QmF4cDUxZTdXM2c3blhRTlJXbUo2aVgwX2xxeDNDMHlsaHdFM3R3S095eG9OdGxGQ1N4MWxkTXl1WFVQZlI5MXlR?oc=5",
+    "publishedAt": "2026-12-18",
+    "category": "declaracao",
+    "isVerifiedSource": true
+  },
+  {
+    "id": "news-ronaldo-caiado-presidente-1797786200909-ob20",
+    "candidateId": "ronaldo-caiado-presidente",
+    "candidateName": "Ronaldo Caiado",
+    "title": "“Não vamos misturar os sinais”: Caiado evita falar sobre disputa de 2028",
+    "source": "Folha Z",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkdyaUctcjNKTDNMZk11MXZkcnpIRHpYRVFHdTd0UjFscFR1QlFhYzRNLXlXODByQTFaLU5aNV9iNVJHTWlPZDBBYjdNdXdEbDNQNWZ0R0RqNFNBLVZfTkhNdDBwcTE0VnB5bGQ2S3lPX09OcC1RRlRXVnJmSUJuWW1lMEY2bnl0OEoxUFZkcHpDMUxIbV9FLUp1MWgtNTVtRkg4?oc=5",
     "publishedAt": "2026-12-18",
     "category": "declaracao",
     "isVerifiedSource": true
@@ -99,17 +110,6 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-tarcisio-governador-1797698837968-5n8v",
-    "candidateId": "tarcisio-governador",
-    "candidateName": "Tarcísio de Freitas (Governador Reeleito SP)",
-    "title": "Tarcísio é diplomado para 2º mandato como governador de SP",
-    "source": "Poder360",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2E4XzZwSlEyNzFGUm45TGtYV2J2Uzd6REVXYnJhM2syVEZmT2FoUHZFcENlUGVUb3Jlc2pXeVVwRUdTUHNIc2l0eWNfWlpBaV9FRGdlVEJXemJzTTlqTnJFTkY3RzEzS2piM1dPaUdxb211SEJ6ZkZCbldJdnlxYkFYM3pDMHdYeENmeGJkMGZmS1U5OThqNEdNT0xwU0Qtc0JlTm5waXdPM1U?oc=5",
-    "publishedAt": "2026-12-18",
-    "category": "declaracao",
-    "isVerifiedSource": true
-  },
-  {
     "id": "news-andre-do-prado-senador-1797698842237-vlzf",
     "candidateId": "andre-do-prado-senador",
     "candidateName": "André do Prado",
@@ -121,7 +121,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-tarcisio-governador-1797786202552-f5yl",
+    "id": "news-tarcisio-governador-1797828666150-r2me",
     "candidateId": "tarcisio-governador",
     "candidateName": "Tarcísio de Freitas (Governador Reeleito SP)",
     "title": "Novo secretariado de Tarcísio de Freitas em SP: conheça os nomes para 2027",
@@ -143,7 +143,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-ricardo-nunes-1797786205765-trr1",
+    "id": "news-ricardo-nunes-1797828668952-9b0x",
     "candidateId": "ricardo-nunes",
     "candidateName": "Ricardo Nunes",
     "title": "Nunes exonera secretário municipal de Educação, Fernando Padula, após quase seis anos no cargo",
@@ -165,7 +165,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-ricardo-nunes-1797786205765-y66s",
+    "id": "news-ricardo-nunes-1797828668952-zscv",
     "candidateId": "ricardo-nunes",
     "candidateName": "Ricardo Nunes",
     "title": "Prefeitura de SP propõe venda de ruas na região da Faria Lima e em Moema por R$ 10 milhões",
@@ -176,7 +176,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-ricardo-nunes-1797786205765-j41n",
+    "id": "news-ricardo-nunes-1797828668952-yqis",
     "candidateId": "ricardo-nunes",
     "candidateName": "Ricardo Nunes",
     "title": "Prestes a anunciar aumento da tarifa, gestão Nunes diz que mudança da escala 6x1 vai custar R$ 1 bi ao sistema de ônibus de SP",
@@ -363,7 +363,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-andre-do-prado-senador-1797786207419-sdgl",
+    "id": "news-andre-do-prado-senador-1797828670336-9wev",
     "candidateId": "andre-do-prado-senador",
     "candidateName": "André do Prado",
     "title": "Eleito senador, André do Prado prepara sucessão na Alesp",
@@ -627,7 +627,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-simone-tebet-senadora-1797786208190-6egq",
+    "id": "news-simone-tebet-senadora-1797828671028-hq4q",
     "candidateId": "simone-tebet-senadora",
     "candidateName": "Simone Tebet",
     "title": "Simone Tebet | Candidata a Senadora em São Paulo nas eleições 2026",
@@ -759,7 +759,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-renan-santos-presidente-1797786200050-xszi",
+    "id": "news-renan-santos-presidente-1797828663841-akvx",
     "candidateId": "renan-santos-presidente",
     "candidateName": "Renan Santos",
     "title": "Missão rejeita rótulo de direita, admite erro por memes na política e reforça Renan Santos rockstar",
@@ -770,7 +770,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-ronaldo-caiado-presidente-1797786200909-nqor",
+    "id": "news-ronaldo-caiado-presidente-1797828664625-vb51",
     "candidateId": "ronaldo-caiado-presidente",
     "candidateName": "Ronaldo Caiado",
     "title": "Caiado diz a site que vai disputar o governo de Goiás em 2030",
@@ -781,7 +781,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-ronaldo-caiado-presidente-1797786200909-fgmz",
+    "id": "news-ronaldo-caiado-presidente-1797828664625-3z7x",
     "candidateId": "ronaldo-caiado-presidente",
     "candidateName": "Ronaldo Caiado",
     "title": "Caiado diz que concorre ao governo de Goiás em 2030",
@@ -880,7 +880,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-romeu-zema-presidente-1797786201729-p9we",
+    "id": "news-romeu-zema-presidente-1797828665387-gq11",
     "candidateId": "romeu-zema-presidente",
     "candidateName": "Romeu Zema",
     "title": "Não fiz um real da dívida de Minas Gerais, diz Zema",
@@ -891,7 +891,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-romeu-zema-presidente-1797786201729-69kg",
+    "id": "news-romeu-zema-presidente-1797828665387-0wru",
     "candidateId": "romeu-zema-presidente",
     "candidateName": "Romeu Zema",
     "title": "Zema rebate Cleitinho após crítica sobre dívida de MG: \"Não tá muito a par\"",
@@ -968,7 +968,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-ricardo-nunes-1797786205765-np88",
+    "id": "news-ricardo-nunes-1797828668952-154i",
     "candidateId": "ricardo-nunes",
     "candidateName": "Ricardo Nunes",
     "title": "Enquanto Nunes tenta viabilizar um sucessor, nomes à direita e à esquerda já se movimentam pela prefeitura de SP",
@@ -1078,23 +1078,23 @@
     "isVerifiedSource": true
   },
   {
+    "id": "news-guilherme-derrite-senador-1797828669632-h0r0",
+    "candidateId": "guilherme-derrite-senador",
+    "candidateName": "Guilherme Derrite",
+    "title": "TRE-SP e MPF recomendam desaprovação das contas de campanha de Derrite",
+    "source": "CNN Brasil",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1pBUU9uTGt0ZXlGQlFoamtuVWFDLTFYZWZIN3ZLcFlsVjNVak93aVo0a2tQUGsyNmtyNFBZNzEwelFXT3FTZnR4MkFuWHY5Mmp3cTZXU0ZsVnNjZGJjdEtmMUltVW1oTGVET1Qxc3RMay1jTnM3aXFSb3hvUWdNbXk3NnB3VEhpMnJEanZyRlBEbGdOSjBzTkZsS3U5NUQwckVoRHROUjF5T2hocnc?oc=5",
+    "publishedAt": "2026-11-27",
+    "category": "declaracao",
+    "isVerifiedSource": true
+  },
+  {
     "id": "news-lula-presidente-1797786198480-j3dy",
     "candidateId": "lula-presidente",
     "candidateName": "Luiz Inácio Lula da Silva",
     "title": "Lula garante benefícios em novo governo, mas defende revisão",
     "source": "Agência Brasil",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb01sSloyWDNVeXRWeENHZFN5Q2k5ZVo2SXhnZm5PMkhiSjFnUXNYS2VVZk11U1FuOGN5Tkc1Snp6SU1PdHVIYXhnZjg2ZXBfZktGY0wzMjRONi1NT2JJVUpncFR6VDBxZWtLM2JtRVRrakZTY3pEeU9SM0JHNHFxdWlrRXpaZmV6cGt4akZzZWg5LVBRcDRaQXNiVm1KamhtVkRDQllJS0s0dEFZZVo2dk1sZFQwZUct?oc=5",
-    "publishedAt": "2026-11-27",
-    "category": "declaracao",
-    "isVerifiedSource": true
-  },
-  {
-    "id": "news-guilherme-derrite-senador-1797786206549-sziv",
-    "candidateId": "guilherme-derrite-senador",
-    "candidateName": "Guilherme Derrite",
-    "title": "TRE-SP e MPF recomendam desaprovação das contas de campanha de Derrite",
-    "source": "CNN Brasil",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1pBUU9uTGt0ZXlGQlFoamtuVWFDLTFYZWZIN3ZLcFlsVjNVak93aVo0a2tQUGsyNmtyNFBZNzEwelFXT3FTZnR4MkFuWHY5Mmp3cTZXU0ZsVnNjZGJjdEtmMUltVW1oTGVET1Qxc3RMay1jTnM3aXFSb3hvUWdNbXk3NnB3VEhpMnJEanZyRlBEbGdOSjBzTkZsS3U5NUQwckVoRHROUjF5T2hocnc?oc=5",
     "publishedAt": "2026-11-27",
     "category": "declaracao",
     "isVerifiedSource": true
@@ -1419,7 +1419,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-renan-santos-presidente-1797786200050-ebk4",
+    "id": "news-renan-santos-presidente-1797828663841-jupm",
     "candidateId": "renan-santos-presidente",
     "candidateName": "Renan Santos",
     "title": "Cleitinho e Renan Santos se reúnem no Missão: \"em breve novidades\"",
@@ -1430,7 +1430,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-haddad-governador-1797786203363-i967",
+    "id": "news-haddad-governador-1797828666883-lg50",
     "candidateId": "haddad-governador",
     "candidateName": "Fernando Haddad",
     "title": "Haddad acerta com Lula que não ocupará ministério, e Camilo ganha força para assumir a Casa Civil",
@@ -1441,7 +1441,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-andre-do-prado-senador-1797786207419-go0p",
+    "id": "news-andre-do-prado-senador-1797828670336-kyko",
     "candidateId": "andre-do-prado-senador",
     "candidateName": "André do Prado",
     "title": "MP Eleitoral pede desaprovação de contas do senador eleito André do Prado",
@@ -3003,7 +3003,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-haddad-governador-1797786203363-3zbl",
+    "id": "news-haddad-governador-1797828666883-c9pm",
     "candidateId": "haddad-governador",
     "candidateName": "Fernando Haddad",
     "title": "Eleições 2026: Ficha de Fernando Haddad (PT)",
@@ -3454,7 +3454,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-ricardo-nunes-1797786205765-9377",
+    "id": "news-ricardo-nunes-1797828668952-ygc1",
     "candidateId": "ricardo-nunes",
     "candidateName": "Ricardo Nunes",
     "title": "Câmara Municipal de SP discute impeachment do prefeito Ricardo Nunes",
@@ -3465,7 +3465,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-arnaldo-jardim-deputado-1797786211123-nxv6",
+    "id": "news-arnaldo-jardim-deputado-1797828673678-4q6u",
     "candidateId": "arnaldo-jardim-deputado",
     "candidateName": "Arnaldo Jardim",
     "title": "Arnaldo Jardim propõe crédito tributário para estoques de remédios",
@@ -3872,7 +3872,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-flavio-bolsonaro-presidente-1797615167704-m4h4",
+    "id": "news-flavio-bolsonaro-presidente-1797828661597-vlmg",
     "candidateId": "flavio-bolsonaro-presidente",
     "candidateName": "Flávio Bolsonaro",
     "title": "Flávio Bolsonaro fugiu para os EUA, diz Agência Reuters",
@@ -4631,7 +4631,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-flavio-bolsonaro-presidente-1797786197630-bmeg",
+    "id": "news-flavio-bolsonaro-presidente-1797828661597-cub2",
     "candidateId": "flavio-bolsonaro-presidente",
     "candidateName": "Flávio Bolsonaro",
     "title": "Veja como foi o resultado das eleições 2026 - Lula derrota Flávio e é reeleito presidente da República, em virada histórica",
@@ -4642,7 +4642,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-augusto-cury-presidente-1797786199263-umr1",
+    "id": "news-augusto-cury-presidente-1797828663119-7nf2",
     "candidateId": "augusto-cury-presidente",
     "candidateName": "Augusto Cury",
     "title": "Augusto Cury vota no 2º turno e diz esperar que Flávio Bolsonaro acabe com a reeleição caso seja eleito",
@@ -5412,7 +5412,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-flavio-bolsonaro-presidente-1797786197629-wofj",
+    "id": "news-flavio-bolsonaro-presidente-1797828661597-p0ig",
     "candidateId": "flavio-bolsonaro-presidente",
     "candidateName": "Flávio Bolsonaro",
     "title": "Direitos Humanos: planos de Lula e Flávio refletem diferença histórica",
@@ -5423,7 +5423,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-augusto-cury-presidente-1797786199263-axng",
+    "id": "news-augusto-cury-presidente-1797828663119-27t2",
     "candidateId": "augusto-cury-presidente",
     "candidateName": "Augusto Cury",
     "title": "Veja quem Augusto Cury apoia no 2º turno entre Flávio e Lula",
@@ -6688,7 +6688,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-guilherme-derrite-senador-1797786206549-itun",
+    "id": "news-guilherme-derrite-senador-1797828669632-rln4",
     "candidateId": "guilherme-derrite-senador",
     "candidateName": "Guilherme Derrite",
     "title": "Derrite desponta como favorito para Segurança Pública em eventual governo Flávio Bolsonaro",
@@ -7187,7 +7187,7 @@
     "category": "pesquisa"
   },
   {
-    "id": "news-baleia-rossi-deputado-1797786211833-k8zh",
+    "id": "news-baleia-rossi-deputado-1797828674340-zd8a",
     "candidateId": "baleia-rossi-deputado",
     "candidateName": "Baleia Rossi",
     "title": "Flávio diz querer discutir mudanças na reforma tributária com Baleia Rossi",
@@ -7198,7 +7198,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-baleia-rossi-deputado-1797786211833-aokt",
+    "id": "news-baleia-rossi-deputado-1797828674340-xk1c",
     "candidateId": "baleia-rossi-deputado",
     "candidateName": "Baleia Rossi",
     "title": "Flávio diz que pretende rever pontos da reforma tributária",
@@ -7538,7 +7538,7 @@
     "category": "declaracao"
   },
   {
-    "id": "news-augusto-cury-presidente-1797786199263-v8c2",
+    "id": "news-augusto-cury-presidente-1797828663119-p7ba",
     "candidateId": "augusto-cury-presidente",
     "candidateName": "Augusto Cury",
     "title": "Flávio Bolsonaro confirma incorporação de propostas de Augusto Cury",
@@ -7841,7 +7841,7 @@
     "category": "declaracao"
   },
   {
-    "id": "news-romeu-zema-presidente-1797786201729-jtpn",
+    "id": "news-romeu-zema-presidente-1797828665387-krpv",
     "candidateId": "romeu-zema-presidente",
     "candidateName": "Romeu Zema",
     "title": "Zema não vence em nenhuma cidade de MG e fica em 3º na cidade natal, Araxá",
@@ -7986,12 +7986,45 @@
     "category": "pesquisa"
   },
   {
-    "id": "news-lula-presidente-1797786198480-zlhv",
-    "candidateId": "lula-presidente",
-    "candidateName": "Luiz Inácio Lula da Silva",
+    "id": "news-flavio-bolsonaro-presidente-1797828661597-s0mr",
+    "candidateId": "flavio-bolsonaro-presidente",
+    "candidateName": "Flávio Bolsonaro",
     "title": "O que esperar das campanhas de Flávio e Lula no 2º turno",
     "source": "Nexo Jornal",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVZidDRfa29lOHNxT1RwZVVoZlNULThSd3NDakgyV0g5MWxRYXkxQnBnWTQ4enJzdGlld3hkcmE2b3RhRTZWZnpmbmUtVmtFYVRYNXJ5eHZ4UWtXZ0doR0tldTgwbGMyVFg4bDI2aTBJUTV2SFJaREt5dU1fekZyc2JNb0t0RUJvNlFWcTc3SzdpZkhnRmlWeDlvTHUzMTZMR3BR?oc=5",
+    "publishedAt": "2026-10-05",
+    "category": "declaracao",
+    "isVerifiedSource": true
+  },
+  {
+    "id": "news-renan-santos-presidente-1797828663841-h1xe",
+    "candidateId": "renan-santos-presidente",
+    "candidateName": "Renan Santos",
+    "title": "Renan descarta apoio no 2º turno; PSD de Caiado libera bases estaduais",
+    "source": "Agência Brasil",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa1hlX0xjOU8zQjM1NDJMeTExdHBCSDI0bjBkbHh1TlJ5VXIzMk9ERUxKUVB3bTVYM3BUSllhU3hTZ3F2Yl9lQnZhOWZSN3FOMWdjQ3VTSE80d1dyYmJjOWF3ZGNtYjhBQjdjWHRtVzBYaG1pczh0SUU1al9kX0VaQXdnc2NSSEFFVTRTd1dLMFZsVVhweXNNQVduQTZuaVE0eWJ6Y0tpX0JMRXk1Q3lCVkl1QmY5N3h3eHZyRmZoU2RrYm5NbFE?oc=5",
+    "publishedAt": "2026-10-05",
+    "category": "declaracao",
+    "isVerifiedSource": true
+  },
+  {
+    "id": "news-haddad-governador-1797828666883-ibpj",
+    "candidateId": "haddad-governador",
+    "candidateName": "Fernando Haddad",
+    "title": "Tarcísio é reeleito em São Paulo com mais de 60% dos votos válidos",
+    "source": "Agência Brasil",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYUZpN0hWbGpMaF9sSTNmYlFmaDVhOUNNR1AxZmlRWkxZRWFoMUJTQ05yamUxT1FoTHN3OEpHcUt4bUpXYm1lY0VlZEFobXJrUVdDM2VQM01maHRMSl9MQTBhTFNmXzhfT29rSjJwUERWZ0dKcko5ekI5QjRJX0h5VVhMTmdMaVIwcTVwN21vSFRBMUd0YVBUak8zcGVkNkdQRTd4bkltMGZmOE9YWkYzOGRCaVcxWjhocXQtSzVvV2NzQzA1ZWx3b3V4SU1qeTlwSmY4STFlOG02aWs?oc=5",
+    "publishedAt": "2026-10-05",
+    "category": "declaracao",
+    "isVerifiedSource": true
+  },
+  {
+    "id": "news-simone-tebet-senadora-1797828671028-xuvl",
+    "candidateId": "simone-tebet-senadora",
+    "candidateName": "Simone Tebet",
+    "title": "Lula lamenta Marina e Tebet fora do Senado: \"como é possível?\"",
+    "source": "Congresso em Foco",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeHBnSUZTWFJiVU9nR0JaV01JcU02TDFGQVV3MXp1cU92Q2JfZF9oOEtUaW1xZGF3b2lKalNydjVET1Nqc0ZrVVdlT24yWFh1VlNIY21qOEE2VGN0d18wd0FibExfYnFzLWZZYTJVNWVYbEtkUkE4QmtWWHlMLURqQjBfWlVwVkd0aS1NUGlhOGo1MnlpLTVGTUY0WWxfamctTEk4WXdYSHFVWWdSMHc?oc=5",
     "publishedAt": "2026-10-05",
     "category": "declaracao",
     "isVerifiedSource": true
@@ -8003,39 +8036,6 @@
     "title": "Flávio Bolsonaro (PL) e Lula (PT) vão disputar o 2º turno para a Presidência da República",
     "source": "Tribunal Superior Eleitoral",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNajZUMmExR1hxNE5MWjFGVXZNNFZoVDFXbmFQZFl5RS1NQlJ1V3JlNUdudnB4U3F3MEpscFhWWjdFWTZFRDRFVXVhaHV6eFBLYXoyc0luQ3dMOF81TWhSeVdVbXY2THZoQzltWmdqRGpyUkxIMzlId25PblZnZzdPYVNmOWtEZmNlUzlSMGp2bFN1dTZhbUlQSEo4S2hFTHJmbEdocWRZX0NRbEl3UlJCaDl2Y0xOdVAyanFUc1M5R0pIb2phY3dIZnVkUHlLMTVXdkE?oc=5",
-    "publishedAt": "2026-10-05",
-    "category": "declaracao",
-    "isVerifiedSource": true
-  },
-  {
-    "id": "news-haddad-governador-1797786203363-0mlt",
-    "candidateId": "haddad-governador",
-    "candidateName": "Fernando Haddad",
-    "title": "Tarcísio é reeleito em São Paulo com mais de 60% dos votos válidos",
-    "source": "Agência Brasil",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYUZpN0hWbGpMaF9sSTNmYlFmaDVhOUNNR1AxZmlRWkxZRWFoMUJTQ05yamUxT1FoTHN3OEpHcUt4bUpXYm1lY0VlZEFobXJrUVdDM2VQM01maHRMSl9MQTBhTFNmXzhfT29rSjJwUERWZ0dKcko5ekI5QjRJX0h5VVhMTmdMaVIwcTVwN21vSFRBMUd0YVBUak8zcGVkNkdQRTd4bkltMGZmOE9YWkYzOGRCaVcxWjhocXQtSzVvV2NzQzA1ZWx3b3V4SU1qeTlwSmY4STFlOG02aWs?oc=5",
-    "publishedAt": "2026-10-05",
-    "category": "declaracao",
-    "isVerifiedSource": true
-  },
-  {
-    "id": "news-simone-tebet-senadora-1797786208190-r1lm",
-    "candidateId": "simone-tebet-senadora",
-    "candidateName": "Simone Tebet",
-    "title": "Lula lamenta Marina e Tebet fora do Senado: \"como é possível?\"",
-    "source": "Congresso em Foco",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeHBnSUZTWFJiVU9nR0JaV01JcU02TDFGQVV3MXp1cU92Q2JfZF9oOEtUaW1xZGF3b2lKalNydjVET1Nqc0ZrVVdlT24yWFh1VlNIY21qOEE2VGN0d18wd0FibExfYnFzLWZZYTJVNWVYbEtkUkE4QmtWWHlMLURqQjBfWlVwVkd0aS1NUGlhOGo1MnlpLTVGTUY0WWxfamctTEk4WXdYSHFVWWdSMHc?oc=5",
-    "publishedAt": "2026-10-05",
-    "category": "declaracao",
-    "isVerifiedSource": true
-  },
-  {
-    "id": "news-renan-santos-presidente-1797740623909-8tjx",
-    "candidateId": "renan-santos-presidente",
-    "candidateName": "Renan Santos",
-    "title": "Renan descarta apoio no 2º turno; PSD de Caiado libera bases estaduais",
-    "source": "Agência Brasil",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa1hlX0xjOU8zQjM1NDJMeTExdHBCSDI0bjBkbHh1TlJ5VXIzMk9ERUxKUVB3bTVYM3BUSllhU3hTZ3F2Yl9lQnZhOWZSN3FOMWdjQ3VTSE80d1dyYmJjOWF3ZGNtYjhBQjdjWHRtVzBYaG1pczh0SUU1al9kX0VaQXdnc2NSSEFFVTRTd1dLMFZsVVhweXNNQVduQTZuaVE0eWJ6Y0tpX0JMRXk1Q3lCVkl1QmY5N3h3eHZyRmZoU2RrYm5NbFE?oc=5",
     "publishedAt": "2026-10-05",
     "category": "declaracao",
     "isVerifiedSource": true
@@ -8244,7 +8244,7 @@
     "category": "declaracao"
   },
   {
-    "id": "news-flavio-bolsonaro-presidente-1797786197630-94n4",
+    "id": "news-flavio-bolsonaro-presidente-1797828661597-iywd",
     "candidateId": "flavio-bolsonaro-presidente",
     "candidateName": "Flávio Bolsonaro",
     "title": "Propostas de Flávio Bolsonaro x Lula para o 2º turno: os contrastes de seus projetos de Brasil",
@@ -8255,18 +8255,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-flavio-bolsonaro-presidente-1797786197630-i1sd",
-    "candidateId": "flavio-bolsonaro-presidente",
-    "candidateName": "Flávio Bolsonaro",
-    "title": "Flávio e Lula vão disputar 2º turno para presidente da República",
-    "source": "Agência Brasil",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdTVNblBWbUV5NHBzRWlNUllGczdtR09LTktPaXptN0RnU1I5aGxHN3dyQXRfdl96TWZyc3JfMmNIMGFYUHI3dXA5NG1jd3dmeVU4eEdVMW5fSi1DR3hhTWJyUmdlWnc3eFZkTE1lQmVlNnpueDIzYklBRzVQNjI2SU1Ud3gyN1h1VHRya2lTWkd6UkYtVFdGQmNBUVN2MkdwWnk1cG1jUUd6MEJ1d1d3VXduWjJGaV95bUhJOC1Bbw?oc=5",
-    "publishedAt": "2026-10-04",
-    "category": "declaracao",
-    "isVerifiedSource": true
-  },
-  {
-    "id": "news-renan-santos-presidente-1797786200050-7x1v",
+    "id": "news-renan-santos-presidente-1797828663841-90q6",
     "candidateId": "renan-santos-presidente",
     "candidateName": "Renan Santos",
     "title": "Empresário e fundador do MBL, Renan Santos estreia em eleições na disputa pela Presidência",
@@ -8277,7 +8266,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-ronaldo-caiado-presidente-1797786200909-60pv",
+    "id": "news-ronaldo-caiado-presidente-1797828664625-opqk",
     "candidateId": "ronaldo-caiado-presidente",
     "candidateName": "Ronaldo Caiado",
     "title": "Com passagens por Câmara, Senado e pelo governo de Goiás, Ronaldo Caiado tenta pela segunda vez chegar à Presidência",
@@ -8288,7 +8277,18 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-romeu-zema-presidente-1797786201729-6tku",
+    "id": "news-ronaldo-caiado-presidente-1797828664625-egq7",
+    "candidateId": "ronaldo-caiado-presidente",
+    "candidateName": "Ronaldo Caiado",
+    "title": "Quinto colocado nas urnas, Ronaldo Caiado diz que \"caiu de pé\"",
+    "source": "Gazeta do Povo",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY0RNM2R6U3VOSndaUG8taV9ZNWVMN0VaR01HTTRfcmNaRWJwTjFXU01TUFQyR3l2R2RyYlF5VG1zWlZzMW9iQzRtUng1X2k2ZEoycUxUM1VibFVFQ1g3NE1fYnhrZ0FBWEg4NG4zUUdfOVBRS2tiRGtJckl5NGN5N0RPNTM5YWpoWVR1Z2dDbHU1cWNfMlhpR0xVSklVcHFwdFd3d2FR?oc=5",
+    "publishedAt": "2026-10-04",
+    "category": "declaracao",
+    "isVerifiedSource": true
+  },
+  {
+    "id": "news-romeu-zema-presidente-1797828665387-sp8k",
     "candidateId": "romeu-zema-presidente",
     "candidateName": "Romeu Zema",
     "title": "Tribunal Eleitoral de Minas vai apurar uso de celular por Zema na urna",
@@ -8299,7 +8299,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-romeu-zema-presidente-1797786201729-zzte",
+    "id": "news-romeu-zema-presidente-1797828665387-g22g",
     "candidateId": "romeu-zema-presidente",
     "candidateName": "Romeu Zema",
     "title": "Quem são e os números dos candidatos ao governo de Minas Gerais (MG) nas eleições 2026",
@@ -8310,7 +8310,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-haddad-governador-1797786203363-60hb",
+    "id": "news-haddad-governador-1797828666883-quhr",
     "candidateId": "haddad-governador",
     "candidateName": "Fernando Haddad",
     "title": "Veja quem são todos os candidatos a governador de São Paulo (SP) nas eleições 2026",
@@ -8321,7 +8321,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-guilherme-derrite-senador-1797786206549-qx5e",
+    "id": "news-guilherme-derrite-senador-1797828669632-eiei",
     "candidateId": "guilherme-derrite-senador",
     "candidateName": "Guilherme Derrite",
     "title": "Guilherme Derrite (PP) e André do Prado (PL) são eleitos senadores por São Paulo",
@@ -8332,7 +8332,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-guilherme-derrite-senador-1797786206549-5yaz",
+    "id": "news-guilherme-derrite-senador-1797828669632-nogm",
     "candidateId": "guilherme-derrite-senador",
     "candidateName": "Guilherme Derrite",
     "title": "Derrite chega ao Senado após gestão na Segurança de SP marcada por alta da letalidade policial e redução de indicadores criminais",
@@ -8343,12 +8343,34 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-simone-tebet-senadora-1797786208190-0xhf",
+    "id": "news-simone-tebet-senadora-1797828671028-1vc6",
+    "candidateId": "simone-tebet-senadora",
+    "candidateName": "Simone Tebet",
+    "title": "Ex-ministra de Lula, Simone Tebet (PSB) perde disputa ao Senado por SP",
+    "source": "UOL Notícias",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUjlzVmxERXhaQXd6amYwSXJCU0Z5eDRTS212T0V3eWgtNmFwQU5yX3kybU04UVR0aHd0bkxsVDhMZm55VDBkQzk3RldoWmp2SVdidXdDWWtiZUlHVTlfZUNGRnJUMmRPaFpfeHB3VFk5RExPSUI5TDU1WG5tVUJnSFFRa09uVy1fOFJGTW9va0ZXOUVQck5WMg?oc=5",
+    "publishedAt": "2026-10-04",
+    "category": "declaracao",
+    "isVerifiedSource": true
+  },
+  {
+    "id": "news-simone-tebet-senadora-1797828671028-pc3a",
     "candidateId": "simone-tebet-senadora",
     "candidateName": "Simone Tebet",
     "title": "Marina Silva e Simone Tebet perdem disputa pelo Senado em SP",
     "source": "Valor Econômico",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa29udlFOVU9sTWVrRnJVSG5SRDZ6SDJaRndrVDZNbkpoeWd3N1V3NW5WM2pwZlg2NVFNWXF0eFpzU0JzNE9pQlNLcFNWSmxZV1VBdHFpYmgybVZZSGs1dVZmUnRsSEdyUEhnekhtblNuSXFNdVdtZ3Z5dkhtRVhoMFJBQmJiVWFPNlhfUHEzcm5ZT2xxWjR1N0RMTVdRcVJNMjNVb2E1TzJ6T1BTbDB1bWt0a1V5QWZBNnVCdVhwZ0tFajU2TDNxRFdxUzHSAdsBQVVfeXFMTjdHYnA1bnpud19xVnpmbzM5eGlTQ3NNQlRubUlEWUZLZHN5TkVLWmYzTHk2bTVUSjVhcUZaYllCMUZlTVZWM19yMUpBZXozRVZmZmJEcHdoMWdVOTBPdGpOaVVYamhhYjItZUtNSVBNZ0tjTjVxcnhnVWFuNE5GTnIyd0RlaGN2bTBtUk1INl9JRjVXOGFLcTFjNGFvdGVJSDRJUHNEZlBRdmRJc2ItdTJ5cC1UZWMzLVNhQXh6WWktQ3VQV01lbkJKZnYxbWZDcDBjaHFRbmtXeTI0?oc=5",
+    "publishedAt": "2026-10-04",
+    "category": "declaracao",
+    "isVerifiedSource": true
+  },
+  {
+    "id": "news-flavio-bolsonaro-presidente-1797786197630-i1sd",
+    "candidateId": "flavio-bolsonaro-presidente",
+    "candidateName": "Flávio Bolsonaro",
+    "title": "Flávio e Lula vão disputar 2º turno para presidente da República",
+    "source": "Agência Brasil",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdTVNblBWbUV5NHBzRWlNUllGczdtR09LTktPaXptN0RnU1I5aGxHN3dyQXRfdl96TWZyc3JfMmNIMGFYUHI3dXA5NG1jd3dmeVU4eEdVMW5fSi1DR3hhTWJyUmdlWnc3eFZkTE1lQmVlNnpueDIzYklBRzVQNjI2SU1Ud3gyN1h1VHRya2lTWkd6UkYtVFdGQmNBUVN2MkdwWnk1cG1jUUd6MEJ1d1d3VXduWjJGaV95bUhJOC1Bbw?oc=5",
     "publishedAt": "2026-10-04",
     "category": "declaracao",
     "isVerifiedSource": true
@@ -8365,17 +8387,6 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-simone-tebet-senadora-1797740631639-th7x",
-    "candidateId": "simone-tebet-senadora",
-    "candidateName": "Simone Tebet",
-    "title": "Ex-ministra de Lula, Simone Tebet (PSB) perde disputa ao Senado por SP",
-    "source": "UOL Notícias",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUjlzVmxERXhaQXd6amYwSXJCU0Z5eDRTS212T0V3eWgtNmFwQU5yX3kybU04UVR0aHd0bkxsVDhMZm55VDBkQzk3RldoWmp2SVdidXdDWWtiZUlHVTlfZUNGRnJUMmRPaFpfeHB3VFk5RExPSUI5TDU1WG5tVUJnSFFRa09uVy1fOFJGTW9va0ZXOUVQck5WMg?oc=5",
-    "publishedAt": "2026-10-04",
-    "category": "declaracao",
-    "isVerifiedSource": true
-  },
-  {
     "id": "news-augusto-cury-presidente-1797615169352-zw7z",
     "candidateId": "augusto-cury-presidente",
     "candidateName": "Augusto Cury",
@@ -8384,17 +8395,6 @@
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMmtvVTl4ZFh1bXJmM2ZOMzItdzVBQmdpMnlYSFRnUU9kbGFsNGplSEVhblQ2NHhGR043YllhSnlMTE0xRmoxRWZUN3NPQTlfU21hQ0swQzR0MXpPNUtHWTBIVGZWekptTXh2OHU3SERBX0lETzZ5a3ctVV94bGZJa01SSGs4MllvLUxUSjBFNTMtTEphVGlCcjdaUmhncWRHVGU2R0tYbTB0dTNpcC1xQm91aFdEUFhaamlkLdIBywFBVV95cUxOTndLczhpanpaS3owT3JtVURWN2lSM1NmaXhyVm15bEpXM243Wk5STlJQRHdSNVB4SkZFanBDNURkVUw1d0xvaFFLSUNiT2lNMVdCem1kYmZ2aXZ3aUdLV0hqMnEzdXlacDlZOFg3Y202RmVYTnJLZ0ZoRlkyNEVKWFUtWDQyMzhiYVMxRkVrN3pYUXBfQmR2R3lsY01UcGlLRUl2N0lZMVctbG8wOVBJSG1rWU93VlJRRWlFMlFGcUIxU1JKNzd6OUgwUQ?oc=5",
     "publishedAt": "2026-10-04",
     "category": "proposta",
-    "isVerifiedSource": true
-  },
-  {
-    "id": "news-ronaldo-caiado-presidente-1797615171034-w3id",
-    "candidateId": "ronaldo-caiado-presidente",
-    "candidateName": "Ronaldo Caiado",
-    "title": "Quinto colocado nas urnas, Ronaldo Caiado diz que \"caiu de pé\"",
-    "source": "Gazeta do Povo",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY0RNM2R6U3VOSndaUG8taV9ZNWVMN0VaR01HTTRfcmNaRWJwTjFXU01TUFQyR3l2R2RyYlF5VG1zWlZzMW9iQzRtUng1X2k2ZEoycUxUM1VibFVFQ1g3NE1fYnhrZ0FBWEg4NG4zUUdfOVBRS2tiRGtJckl5NGN5N0RPNTM5YWpoWVR1Z2dDbHU1cWNfMlhpR0xVSklVcHFwdFd3d2FR?oc=5",
-    "publishedAt": "2026-10-04",
-    "category": "declaracao",
     "isVerifiedSource": true
   },
   {
@@ -9212,7 +9212,7 @@
     "category": "pesquisa"
   },
   {
-    "id": "news-renan-santos-presidente-1797740623909-w9r4",
+    "id": "news-renan-santos-presidente-1797828663841-lmmh",
     "candidateId": "renan-santos-presidente",
     "candidateName": "Renan Santos",
     "title": "Partido Missão pede ao TSE inclusão de Renan Santos em debate",
@@ -9278,7 +9278,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-arnaldo-jardim-deputado-1797786211123-bugy",
+    "id": "news-arnaldo-jardim-deputado-1797828673678-xq4v",
     "candidateId": "arnaldo-jardim-deputado",
     "candidateName": "Arnaldo Jardim",
     "title": "Bitributação pode travar reciclagem de aço, diz deputado",
@@ -9343,7 +9343,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-marcos-pontes-senador-1797698843769-7ees",
+    "id": "news-marcos-pontes-senador-1797828671725-qcaa",
     "candidateId": "marcos-pontes-senador",
     "candidateName": "Marcos Pontes",
     "title": "Astronauta Marcos Pontes pede voto para Wellington",
@@ -9396,7 +9396,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-simone-tebet-senadora-1797786208190-yhz3",
+    "id": "news-simone-tebet-senadora-1797828671028-p0in",
     "candidateId": "simone-tebet-senadora",
     "candidateName": "Simone Tebet",
     "title": "Quaest Senado SP: Derrite tem 16%; Marina, 13%; e Simone Tebet, 12%",
@@ -9407,7 +9407,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-augusto-cury-presidente-1797786199263-xrmu",
+    "id": "news-augusto-cury-presidente-1797828663118-6x2n",
     "candidateId": "augusto-cury-presidente",
     "candidateName": "Augusto Cury",
     "title": "Augusto Cury propõe mandato de oito anos no STF e semipresidencialismo",
@@ -9545,7 +9545,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-augusto-cury-presidente-1797786199263-ct1e",
+    "id": "news-augusto-cury-presidente-1797828663119-vk01",
     "candidateId": "augusto-cury-presidente",
     "candidateName": "Augusto Cury",
     "title": "Quem é Augusto Cury, escritor que disputa a Presidência nas eleições 2026",
@@ -9611,6 +9611,17 @@
     "isVerifiedSource": true
   },
   {
+    "id": "news-ronaldo-caiado-presidente-1797828664625-mqpy",
+    "candidateId": "ronaldo-caiado-presidente",
+    "candidateName": "Ronaldo Caiado",
+    "title": "Eleições 2026: Ronaldo Caiado é o candidato do PSD à Presidência",
+    "source": "Agência Brasil",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdTF1NV84VlRhVzVGOXMxMjhFVUlCTDdTSUhCN3JtRlNPX0wwaEh1VEo5Nzg0dXliM0JZZkE0TXlodF8tc19Zb19EODNxV0czSF80Zkl5R2EyVHJQWDVwbVhMN2E5WHVkUlJNQ2czYmd4NThyR3BMcnhDbGY0QlVTVXpZNG5ya0lqbzZvYmc2cE12SUZBaHRFQ01CZWF5elJjeTZlaVJqcmdrMWd6ZTJSUUQ1Mkd1c1JFZC1Z?oc=5",
+    "publishedAt": "2026-08-18",
+    "category": "declaracao",
+    "isVerifiedSource": true
+  },
+  {
     "id": "news-renan-santos-presidente-1797786200050-3335",
     "candidateId": "renan-santos-presidente",
     "candidateName": "Renan Santos",
@@ -9622,18 +9633,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-ronaldo-caiado-presidente-1797786200909-uouo",
-    "candidateId": "ronaldo-caiado-presidente",
-    "candidateName": "Ronaldo Caiado",
-    "title": "Eleições 2026: Ronaldo Caiado é o candidato do PSD à Presidência",
-    "source": "Agência Brasil",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdTF1NV84VlRhVzVGOXMxMjhFVUlCTDdTSUhCN3JtRlNPX0wwaEh1VEo5Nzg0dXliM0JZZkE0TXlodF8tc19Zb19EODNxV0czSF80Zkl5R2EyVHJQWDVwbVhMN2E5WHVkUlJNQ2czYmd4NThyR3BMcnhDbGY0QlVTVXpZNG5ya0lqbzZvYmc2cE12SUZBaHRFQ01CZWF5elJjeTZlaVJqcmdrMWd6ZTJSUUQ1Mkd1c1JFZC1Z?oc=5",
-    "publishedAt": "2026-08-18",
-    "category": "declaracao",
-    "isVerifiedSource": true
-  },
-  {
-    "id": "news-guilherme-boulos-1797399907340-29yq",
+    "id": "news-guilherme-boulos-1797828667538-fyfb",
     "candidateId": "guilherme-boulos",
     "candidateName": "Guilherme Boulos",
     "title": "Projeto obriga postos a detalhar preço dos combustíveis na nota fiscal",
@@ -9655,7 +9655,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-marcio-franca-1797786204942-zqg4",
+    "id": "news-marcio-franca-1797828668223-jt6v",
     "candidateId": "marcio-franca",
     "candidateName": "Márcio França",
     "title": "Vice de Haddad, Márcio França aposta na experiência para voltar ao Palácio dos Bandeirantes",
@@ -9710,7 +9710,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-marcio-franca-1797786204942-2ao9",
+    "id": "news-marcio-franca-1797828668223-3c6z",
     "candidateId": "marcio-franca",
     "candidateName": "Márcio França",
     "title": "PT lança candidatura de Fernando Haddad ao governo de São Paulo",
@@ -9754,7 +9754,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-rodrigo-agostinho-deputado-1797786209729-jz5g",
+    "id": "news-rodrigo-agostinho-deputado-1797828672390-fi4n",
     "candidateId": "rodrigo-agostinho-deputado",
     "candidateName": "Rodrigo Agostinho",
     "title": "Ex-presidente do Ibama, Rodrigo Agostinho anuncia pré-candidatura a deputado federal por SP",
@@ -9819,7 +9819,7 @@
     "category": "proposta"
   },
   {
-    "id": "news-marcio-franca-1797786204943-djf0",
+    "id": "news-marcio-franca-1797828668223-7bf2",
     "candidateId": "marcio-franca",
     "candidateName": "Márcio França",
     "title": "Haddad confirma Márcio França como vice e fecha chapa em São Paulo",
@@ -9984,7 +9984,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-marcos-pontes-senador-1797786208990-tej9",
+    "id": "news-marcos-pontes-senador-1797828671725-wh75",
     "candidateId": "marcos-pontes-senador",
     "candidateName": "Marcos Pontes",
     "title": "Brasil pode tratar terras-raras como soja, diz Marcos Pontes",
@@ -10006,7 +10006,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-capitao-augusto-deputado-1797615180462-qt2u",
+    "id": "news-capitao-augusto-deputado-1797828673053-govw",
     "candidateId": "capitao-augusto-deputado",
     "candidateName": "Capitão Augusto",
     "title": "Deputado do PL contrata empresa de vereador do partido com cota parlamentar",
@@ -10017,7 +10017,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-marcos-pontes-senador-1797786208990-a2vh",
+    "id": "news-marcos-pontes-senador-1797828671725-pbca",
     "candidateId": "marcos-pontes-senador",
     "candidateName": "Marcos Pontes",
     "title": "Marcos Pontes pede abstenção para identificar opositores de Jorge Messias",
@@ -10028,7 +10028,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-guilherme-boulos-1797786204037-jijg",
+    "id": "news-guilherme-boulos-1797828667538-6bbd",
     "candidateId": "guilherme-boulos",
     "candidateName": "Guilherme Boulos",
     "title": "Governo admite projeto de lei como alternativa à PEC do fim da escala 6x1, diz Boulos",
@@ -10061,7 +10061,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-rodrigo-agostinho-deputado-1797786209729-nm1i",
+    "id": "news-rodrigo-agostinho-deputado-1797828672390-ftxm",
     "candidateId": "rodrigo-agostinho-deputado",
     "candidateName": "Rodrigo Agostinho",
     "title": "Rodrigo Agostinho deixa presidência do Ibama após três anos",
@@ -10083,7 +10083,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-marcio-franca-1797698840076-0n7j",
+    "id": "news-marcio-franca-1797828668223-d18e",
     "candidateId": "marcio-franca",
     "candidateName": "Márcio França",
     "title": "Ministério do Empreendedorismo tem impasse sobre sucessão",
@@ -10105,18 +10105,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-rodrigo-agostinho-deputado-1797786209729-8cjj",
-    "candidateId": "rodrigo-agostinho-deputado",
-    "candidateName": "Rodrigo Agostinho",
-    "title": "Petrobras concluirá análise da Margem Equatorial em semanas, diz Ibama",
-    "source": "Poder360",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPamRZb1JMVDhveUNmcEVGbmtaX0w0UmtMNzRlN0dXZ2JOUl94VTlUeWliZ2NNS3cwM1REVHRpVHg2aWhFNDFiNmk4WkZvRE1heWdmbDV5SFdvWU5PQUo4UUJUS2dTRnBNVVVwcy1iTVBqMGNDZGpadTlKdVlmWUtIZUU1MWFFbGJocVRIUHRtQzZnWndud0tBakpoM1RkVS0taTMwYl9keG0yZ2pnQmI0dFFR?oc=5",
-    "publishedAt": "2026-04-01",
-    "category": "gestao",
-    "isVerifiedSource": true
-  },
-  {
-    "id": "news-marcio-franca-1797698840076-sfuf",
+    "id": "news-marcio-franca-1797828668223-szzw",
     "candidateId": "marcio-franca",
     "candidateName": "Márcio França",
     "title": "Queda de braço por sucessão em ministério opõe França e João Campos",
@@ -10124,6 +10113,17 @@
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0VCOHFpQldOckNQR3ZnTzlSVktTQ052SjFoa1loSnNIajE3ek5ZVjBnLVA5WXhtOVBtTUhlOElsRUVPSXNVTlpnVk5GOEhwZF9aYktKNFo5TG1CaV9TUEluRkNrNW9JRlFQYjNrS0syeDNTWmNvTV9hdmUzQnNNYi0yN2thMTJqTno3UU0td3BsUXMwY3Y5ZWRQQ3ZRbzlsRDI5QV9OTVZ5VVBWQm80?oc=5",
     "publishedAt": "2026-04-01",
     "category": "declaracao",
+    "isVerifiedSource": true
+  },
+  {
+    "id": "news-rodrigo-agostinho-deputado-1797828672390-8cpi",
+    "candidateId": "rodrigo-agostinho-deputado",
+    "candidateName": "Rodrigo Agostinho",
+    "title": "Petrobras concluirá análise da Margem Equatorial em semanas, diz Ibama",
+    "source": "Poder360",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPamRZb1JMVDhveUNmcEVGbmtaX0w0UmtMNzRlN0dXZ2JOUl94VTlUeWliZ2NNS3cwM1REVHRpVHg2aWhFNDFiNmk4WkZvRE1heWdmbDV5SFdvWU5PQUo4UUJUS2dTRnBNVVVwcy1iTVBqMGNDZGpadTlKdVlmWUtIZUU1MWFFbGJocVRIUHRtQzZnWndud0tBakpoM1RkVS0taTMwYl9keG0yZ2pnQmI0dFFR?oc=5",
+    "publishedAt": "2026-04-01",
+    "category": "gestao",
     "isVerifiedSource": true
   },
   {
@@ -10138,7 +10138,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-guilherme-boulos-1797786204037-aoub",
+    "id": "news-guilherme-boulos-1797828667538-6yya",
     "candidateId": "guilherme-boulos",
     "candidateName": "Guilherme Boulos",
     "title": "Boulos sobre 6x1: se houver demora, governo envia projeto com urgência",
@@ -10149,7 +10149,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-capitao-augusto-deputado-1797786210483-2jtv",
+    "id": "news-capitao-augusto-deputado-1797828673053-5uoh",
     "candidateId": "capitao-augusto-deputado",
     "candidateName": "Capitão Augusto",
     "title": "Deputado quer extinção da Ancine, EBC e de outros oito órgãos federais",
@@ -10182,7 +10182,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-rodrigo-agostinho-deputado-1797786209729-qis1",
+    "id": "news-rodrigo-agostinho-deputado-1797828672390-uxhh",
     "candidateId": "rodrigo-agostinho-deputado",
     "candidateName": "Rodrigo Agostinho",
     "title": "Governo divulga planejamento para enfrentar incêndios em 2026",
@@ -10226,7 +10226,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-guilherme-boulos-1797786204037-5y0b",
+    "id": "news-guilherme-boulos-1797828667538-aa6i",
     "candidateId": "guilherme-boulos",
     "candidateName": "Guilherme Boulos",
     "title": "Boulos diz que trabalhador por aplicativo trabalha em escala 7×0 e defende regulamentação",
@@ -10303,7 +10303,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-arnaldo-jardim-deputado-1797786211123-e3fs",
+    "id": "news-arnaldo-jardim-deputado-1797828673678-hdrc",
     "candidateId": "arnaldo-jardim-deputado",
     "candidateName": "Arnaldo Jardim",
     "title": "A batalha tributária dos fundos: o caso do Fiagro",
@@ -10314,7 +10314,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-guilherme-boulos-1797786204037-20fb",
+    "id": "news-guilherme-boulos-1797828667538-lxk2",
     "candidateId": "guilherme-boulos",
     "candidateName": "Guilherme Boulos",
     "title": "Guilherme Boulos apresenta projeto de lei para taxar big techs",
@@ -10435,7 +10435,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-arnaldo-jardim-deputado-1797569032144-8urn",
+    "id": "news-arnaldo-jardim-deputado-1797828673678-2jxy",
     "candidateId": "arnaldo-jardim-deputado",
     "candidateName": "Arnaldo Jardim",
     "title": "Regulamentação da reforma tributária: como votaram os deputados",
@@ -10468,7 +10468,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-arnaldo-jardim-deputado-1797786211123-vyrn",
+    "id": "news-arnaldo-jardim-deputado-1797828673678-zin8",
     "candidateId": "arnaldo-jardim-deputado",
     "candidateName": "Arnaldo Jardim",
     "title": "Ao vivo: Danilo Forte faz audiência sobre a reforma tributária",
@@ -10566,7 +10566,7 @@
     "category": "proposta"
   },
   {
-    "id": "news-baleia-rossi-deputado-1797786211833-zlth",
+    "id": "news-baleia-rossi-deputado-1797828674340-i8se",
     "candidateId": "baleia-rossi-deputado",
     "candidateName": "Baleia Rossi",
     "title": "O que é a PEC 45/2019 e o que o texto propõe para a reforma tributária?",
@@ -10588,7 +10588,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-baleia-rossi-deputado-1797786211833-gyg9",
+    "id": "news-baleia-rossi-deputado-1797828674341-h2wk",
     "candidateId": "baleia-rossi-deputado",
     "candidateName": "Baleia Rossi",
     "title": "Deputados ouvem autores das propostas de reforma tributária. Acompanhe",
@@ -10621,7 +10621,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-baleia-rossi-deputado-1797786211833-fyy1",
+    "id": "news-baleia-rossi-deputado-1797828674340-61ya",
     "candidateId": "baleia-rossi-deputado",
     "candidateName": "Baleia Rossi",
     "title": "Reforma tributária será fatiada, confirma Baleia Rossi",
@@ -10654,7 +10654,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-rodrigo-agostinho-deputado-1797740633193-i1zl",
+    "id": "news-rodrigo-agostinho-deputado-1797828672390-208g",
     "candidateId": "rodrigo-agostinho-deputado",
     "candidateName": "Rodrigo Agostinho",
     "title": "Rodrigo Agostinho deve ser o escolhido por Marina para ocupar a presidência do Ibama",
@@ -10742,7 +10742,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-marcos-pontes-senador-1797786208990-7kl7",
+    "id": "news-marcos-pontes-senador-1797828671725-vn1c",
     "candidateId": "marcos-pontes-senador",
     "candidateName": "Marcos Pontes",
     "title": "MCTI anuncia R$ 280 milhões para institutos de ciência e tecnologia",
@@ -10764,7 +10764,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-marcos-pontes-senador-1797786208990-pzjy",
+    "id": "news-marcos-pontes-senador-1797828671725-gz1w",
     "candidateId": "marcos-pontes-senador",
     "candidateName": "Marcos Pontes",
     "title": "Ministro Marcos Pontes diz que Brasil será grande produtor de vacinas",
@@ -10819,7 +10819,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-capitao-augusto-deputado-1797786210483-kss5",
+    "id": "news-capitao-augusto-deputado-1797828673053-pqsj",
     "candidateId": "capitao-augusto-deputado",
     "candidateName": "Capitão Augusto",
     "title": "Deputado Capitão Augusto lança candidatura à presidência da Câmara",
@@ -10830,7 +10830,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-capitao-augusto-deputado-1797786210483-z7dq",
+    "id": "news-capitao-augusto-deputado-1797828673053-x2bn",
     "candidateId": "capitao-augusto-deputado",
     "candidateName": "Capitão Augusto",
     "title": "Candidato à Presidência da Câmara, Capitão Augusto aposta em traições na votação secreta",
@@ -10852,7 +10852,7 @@
     "isVerifiedSource": true
   },
   {
-    "id": "news-capitao-augusto-deputado-1797786210483-fd59",
+    "id": "news-capitao-augusto-deputado-1797828673053-rkts",
     "candidateId": "capitao-augusto-deputado",
     "candidateName": "Capitão Augusto",
     "title": "Candidato à presidência da Câmara, deputado distribui anéis banhados a ouro e prata",
